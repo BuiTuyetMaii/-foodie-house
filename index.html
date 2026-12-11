@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Foodie House - thực đơn món ngon và mẫu đặt món trực tuyến.">
+  <title>Foodie House | Măm đê! </title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #fff9f2; color: #563c32; font-family: Arial, Helvetica, sans-serif; line-height: 1.7; }
+    header { background: #ffe3c8; text-align: center; padding: 42px 18px 26px; border-bottom: 3px solid #ffd0a7; }
+    h1 { color: #b65b32; font-size: 2.5rem; margin: 0 0 6px; }
+    header p { margin: 0 0 22px; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    nav a { background: #fffaf5; color: #a6502d; padding: 8px 15px; border-radius: 22px; text-decoration: none; font-weight: bold; }
+    nav a:hover, nav a:focus { background: #f6b989; color: #4a2e24; }
+    main { max-width: 960px; margin: 28px auto; padding: 0 16px; }
+    section { background: #fff; border: 1px solid #f4dfd0; border-radius: 18px; padding: 25px 30px; margin-bottom: 24px; box-shadow: 0 4px 14px #8b54200c; }
+    h2 { color: #b65b32; margin-top: 0; }
+    h3 { color: #9d5737; }
+    main > hr, body > hr { display: none; }
+    li { margin-bottom: 7px; }
+    table { border-collapse: collapse; width: 100%; font-size: .96rem; }
+    caption { padding: 8px; font-weight: bold; }
+    th, td { border: 1px solid #ebcbb7; padding: 10px; text-align: left; }
+    th { background: #ffdfc1; }
+    tr:nth-child(even) { background: #fff8f1; }
+    figure { display: inline-block; vertical-align: top; width: 30%; min-width: 190px; margin: 10px 1%; }
+    figure img { width: 100%; height: 180px; object-fit: cover; border-radius: 12px; }
+    figcaption { font-size: .9rem; color: #755b50; }
+    fieldset { border: 1px solid #ecc7af; border-radius: 14px; background: #fffaf5; padding: 18px; }
+    legend { font-weight: bold; color: #a6502d; }
+    input[type=text], input[type=number], select, textarea { width: min(100%, 420px); padding: 10px; border: 1px solid #d7b6a1; border-radius: 8px; background: white; font: inherit; }
+    button { border: 0; border-radius: 10px; padding: 11px 17px; background: #e9a16e; color: #43291e; font-weight: bold; cursor: pointer; margin: 4px; }
+    button:hover { background: #f4bc93; }
+    a { color: #a74d29; }
+    footer { text-align: center; background: #ffe3c8; padding: 24px 12px; }
+    @media (max-width: 620px) { h1 { font-size: 2rem; } section { padding: 19px 16px; } figure { display: block; width: 100%; margin: 15px 0; } table { font-size: .82rem; } th,td { padding: 6px; } }
+  </style>
+</head>
+<body id="dau-trang">
+  <header>
+    <h1> Foodie House</h1>
+    <p><em>Mood đang tụt, ăn một phút là vụt lên mây!</em></p>
+    <nav aria-label="Điều hướng">
+      <a href="#gioi-thieu">Giới thiệu</a> 
+      <a href="#thuc-don">Thực đơn</a> 
+      <a href="#hinh-anh">Hình ảnh</a> 
+      <a href="#dat-mon">Đặt món</a> 
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+  </header>
+  <hr>
+  <main>
+    <section id="gioi-thieu">
+      <img src="https://sixtyandme.com/wp-content/uploads/2021/08/Sixty-and-Me_How-to-Redefine-Feel-Good-Food.jpg" alt="" width="610">
+      <h2>Đói bụng rồi? Ghé Foodie House thôi!</h2>
+      <p>Một chiếc burger thơm ngon, chút khoai tây giòn rụm và ly trà đào mát lạnh.</p>
+      <p>Đôi khi, niềm vui chỉ đơn giản là được ăn món mình thích cùng người mình thương.</p>
+     
+    </section>
+    <hr>
+    <section id="thuc-don">
+      <h2>Thực đơn hôm nay</h2>
+      <table border="1" cellpadding="10" cellspacing="0">
+        <caption>Thực đơn Foodie House</caption>
+        <thead>
+          <tr><th scope="col">STT</th><th scope="col">Món ăn</th><th scope="col">Mô tả</th><th scope="col">Giá</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Burger bò phô mai</td><td>Bánh mềm, thịt bò, phô mai và rau</td><td>45.000đ</td></tr>
+          <tr><td>2</td><td>Gà rán giòn</td><td>Gà chiên vàng, dùng cùng tương ớt</td><td>39.000đ</td></tr>
+          <tr><td>3</td><td>Pizza xúc xích</td><td>Đế bánh, sốt cà chua, xúc xích và phô mai</td><td>89.000đ</td></tr>
+          <tr><td>4</td><td>Khoai tây chiên</td><td>Khoai chiên giòn, thêm chút muối</td><td>25.000đ</td></tr>
+          <tr><td>5</td><td>Trà đào</td><td>Trà mát, thơm vị đào</td><td>25.000đ</td></tr>
+        </tbody>
+      </table>
+      <h3>Gợi ý combo cho buổi chiều</h3>
+      <ol>
+        <li><strong>Combo đi học về:</strong> Burger bò + trà đào.</li>
+        <li><strong>Combo xem phim:</strong> Gà rán + khoai tây chiên.</li>
+        <li><strong>Combo tụ tập:</strong> Pizza + hai ly trà đào.</li>
+      </ol>
+    </section>
+    <hr>
+    <section id="hinh-anh">
+      <h2> Góc món ngon</h2>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=720&amp;q=80" alt="Burger với thịt và rau" width="320">
+        <figcaption>Burger bò phô mai</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=720&amp;q=80" alt="Pizza phủ phô mai và các loại nhân" width="320">
+        <figcaption>Pizza</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&amp;fit=crop&amp;w=720&amp;q=80" alt="Khoai tây chiên vàng giòn" width="320">
+        <figcaption>Khoai tây chiên</figcaption>
+      </figure>
+    </section>
+    <hr>
+    <section id="dat-mon">
+      <h2> Thử đặt món</h2>
+      <form action="#dat-mon" method="get">
+        <fieldset>
+          <legend>Thông tin đặt món mẫu</legend>
+          <p><label for="ten">Tên gọi của bạn:</label><br>
+          <input type="text" id="ten" name="ten" placeholder="Ví dụ: Mai" required maxlength="50"></p>
+          <p><label for="mon">Chọn món:</label><br>
+          <select id="mon" name="mon" required>
+            <option value="">-- Chọn một món --</option>
+            <option value="burger">Burger bò phô mai</option>
+            <option value="ga-ran">Gà rán giòn</option>
+            <option value="pizza">Pizza xúc xích</option>
+            <option value="khoai">Khoai tây chiên</option>
+            <option value="tra-dao">Trà đào</option>
+          </select></p>
+          <p><label for="so-luong">Số lượng:</label><br>
+          <input type="number" id="so-luong" name="so-luong" min="1" max="20" value="1" required></p>
+          <p>Hình thức nhận món:</p>
+          <p><label><input type="radio" name="nhan-mon" value="tai-quan" checked> Ăn tại quán</label><br>
+          <label><input type="radio" name="nhan-mon" value="mang-ve"> Mang về</label></p>
+          <p><label for="ghi-chu">Ghi chú:</label><br>
+          <textarea id="ghi-chu" name="ghi-chu" rows="4" cols="35" maxlength="200" placeholder="Ví dụ: Không cay, ít sốt..."></textarea></p>
+          <p><label><input type="checkbox" required> Tôi hiểu đây chỉ là biểu mẫu thực hành, không tạo đơn hàng thật.</label></p>
+          <button type="submit">Thử gửi biểu mẫu</button>
+          <button type="reset">Nhập lại</button>
+        </fieldset>
+      </form>
+      <p><small>Chú ý: Khi bấm thử gửi, trình duyệt chỉ tải lại trang kèm dữ liệu mẫu trên địa chỉ URL. Không có đơn hàng nào được xử lý. Không nhập số điện thoại, địa chỉ hoặc thông tin nhạy cảm.</small></p>
+    </section>
+    <hr>
+    <section id="lien-he">
+      <h2> Liên hệ và tìm hiểu thêm</h2>
+      <p>Foodie House hiện là <strong>ý tưởng quán ăn giả định</strong> trong bài tập cá nhân, chưa có địa chỉ hoặc số điện thoại kinh doanh.</p>
+      <p>Nếu muốn tìm thêm cảm hứng về món ăn, bạn có thể ghé <a href="https://www.bbcgoodfood.com/" target="_blank" rel="noopener noreferrer">BBC Good Food</a>.</p>
+    </section>
+  </main>
+  <hr>
+  <footer>
+    <p>© 2026 Foodie House </p>
+    <p><a href="#dau-trang">↑ Quay về đầu trang</a></p>
+  </footer>
+</body>
+</html>
